@@ -12,15 +12,14 @@ Frontend web application for ConnectUni — a university networking platform tha
 
 ### Production Application
 
-https://d1hl36km7a0922.cloudfront.net
+https://app.centreun.site
 
 ### Backend API
-
-https://connectuni-api.ddns.net
+https://api.centreun.site
 
 ### API Documentation
 
-https://connectuni-api.ddns.net/docs
+https://api.centreun.site/docs
 
 ---
 
@@ -355,7 +354,7 @@ npm run preview
 
 **Dafe**
 
-Software Engineer
+Software Engineer/Founder
 
 GitHub: https://github.com/Beastly12
 
