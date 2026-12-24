@@ -5,8 +5,8 @@
  * - Normalizes backend failures into ApiError instances
  */
 
-const BASE_URL = import.meta.env.VITE_API_URL ?? "https://cuni-api.ddns.net"
-// const BASE_URL = "https://cuni-api.ddns.net"
+const BASE_URL = import.meta.env.VITE_API_URL ?? "https://api.centreun.site"
+// const BASE_URL = "https://api.centreun.site"
 
 type QueryParamValue = string | number | boolean | undefined
 
